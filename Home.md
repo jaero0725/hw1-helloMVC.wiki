@@ -1,6 +1,6 @@
 
 # < MVC 패턴을 이용하여 회원 등록 기능 구현 >  
-#- Choi Jae Ho
+# 1514043 Choi Jae Ho
 ---
 ### 회원등록 기능 구현 방법
 #### 1) view 부분에서 registerFrom.jsp 에서 회원등록 폼에서 form을 post방식으로 submit 한다.
